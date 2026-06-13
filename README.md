@@ -1,0 +1,2 @@
+# Shopcoin
+Coin
